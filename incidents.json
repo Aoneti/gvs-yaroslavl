@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-11-28T21:58:17.240Z",
+  "fetchedAt": "2026-11-29T08:12:08.167Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 36,
-  "total": 36,
+  "apiTotal": 37,
+  "total": 37,
   "emergency": 21,
-  "planned": 15,
+  "planned": 16,
   "groups": [
     {
       "name": "Горячее водоснабжение",
@@ -237,6 +237,20 @@
             "+7 (4852) 593-519"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/planovoe-otklyuchenie-otopleniya-i-goryachego-vodosnabzheniya-20588"
+        },
+        {
+          "id": 20631,
+          "address": "ул. Тургенева: д. 19",
+          "typeLabel": "план",
+          "typeDescription": "Плановое отключение отопления и горячего водоснабжения",
+          "dateInterval": "с 29 ноября, 09:30 по 29 ноября, 15:30",
+          "startTs": 1795933800,
+          "endTs": 1795955400,
+          "contacts": "АО «Ярославские энергосистемы»: +7 (4852) 593-519",
+          "phones": [
+            "+7 (4852) 593-519"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/planovoe-otklyuchenie-otopleniya-i-goryachego-vodosnabzheniya-20631"
         }
       ]
     },
