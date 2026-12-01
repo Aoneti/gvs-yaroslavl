@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/favicon.svg" alt="Логотип проекта: капля воды с язычком пламени" width="120">
+</div>
+
 # Отключение горячей воды в Ярославле
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
