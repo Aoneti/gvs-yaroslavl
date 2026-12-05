@@ -1,18 +1,32 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-04T22:16:27.281Z",
+  "fetchedAt": "2026-12-05T08:39:58.532Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 29,
-  "total": 29,
-  "emergency": 8,
-  "planned": 21,
+  "apiTotal": 31,
+  "total": 31,
+  "emergency": 6,
+  "planned": 25,
   "groups": [
     {
       "name": "Горячее водоснабжение",
       "items": [
+        {
+          "id": 20774,
+          "address": "пр-кт Ленинградский: д. 74",
+          "typeLabel": "план",
+          "typeDescription": "Течь стояка (ГВС)",
+          "dateInterval": "с 4 декабря, 14:53 по 7 декабря, 23:55",
+          "startTs": 1796385180,
+          "endTs": 1796676900,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/tech-stoyaka-20774"
+        },
         {
           "id": 20719,
           "address": "пр-кт Дзержинского: д. 8, к. 2",
@@ -165,34 +179,6 @@
       "name": "Отопление",
       "items": [
         {
-          "id": 20748,
-          "address": "ул. Громова: д. 48",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы на линии",
-          "dateInterval": "с 4 декабря, 00:00 по 7 декабря, 23:00",
-          "startTs": 1796331600,
-          "endTs": 1796673600,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-20748"
-        },
-        {
-          "id": 20716,
-          "address": "ул. Панина: д. 22а",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы на линии",
-          "dateInterval": "с 2 декабря, 16:00 по 4 декабря, 23:55",
-          "startTs": 1796216400,
-          "endTs": 1796417700,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-20716"
-        },
-        {
           "id": 20384,
           "address": "ул. Громова: д. 28",
           "typeLabel": "авария",
@@ -280,6 +266,48 @@
             "+7 (4852) 253-895"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/planovoe-otklyuchenie-otopleniya-20768"
+        },
+        {
+          "id": 20775,
+          "address": "ул. Панина: д. 39",
+          "typeLabel": "план",
+          "typeDescription": "Ремонт стояков",
+          "dateInterval": "с 5 декабря, 01:53 по 7 декабря, 23:55",
+          "startTs": 1796424780,
+          "endTs": 1796676900,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remont-stoyakov-20775"
+        },
+        {
+          "id": 20772,
+          "address": "ул. Волгоградская: д. 59",
+          "typeLabel": "план",
+          "typeDescription": "Ремонт стояков",
+          "dateInterval": "с 4 декабря, 22:20 по 7 декабря, 23:55",
+          "startTs": 1796412000,
+          "endTs": 1796676900,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remont-stoyakov-20772"
+        },
+        {
+          "id": 20773,
+          "address": "пер. Красноперевальский: д. 8",
+          "typeLabel": "план",
+          "typeDescription": "Ремонт стояков",
+          "dateInterval": "с 4 декабря, 20:52 по 7 декабря, 23:55",
+          "startTs": 1796406720,
+          "endTs": 1796676900,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remont-stoyakov-20773"
         },
         {
           "id": 20725,
