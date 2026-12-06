@@ -1,18 +1,32 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-05T22:06:58.236Z",
+  "fetchedAt": "2026-12-06T08:26:07.051Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 27,
-  "total": 27,
-  "emergency": 6,
-  "planned": 21,
+  "apiTotal": 30,
+  "total": 30,
+  "emergency": 7,
+  "planned": 23,
   "groups": [
     {
       "name": "Горячее водоснабжение",
       "items": [
+        {
+          "id": 20785,
+          "address": "проезд Моторостроителей: д. 8",
+          "typeLabel": "план",
+          "typeDescription": "Течь стояка (ГВС)",
+          "dateInterval": "с 6 декабря, 20:53 по 7 декабря, 23:55",
+          "startTs": 1796579580,
+          "endTs": 1796676900,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/tech-stoyaka-20785"
+        },
         {
           "id": 20778,
           "address": "пр-кт Дзержинского: д. 37",
@@ -144,6 +158,21 @@
       "name": "Холодное водоснабжение",
       "items": [
         {
+          "id": 20786,
+          "address": "пер. Колодезный: д. 7/8, д. 4, д. 3; ул. Суворовская: д. 10, д. 12, д. 12а, д. 8",
+          "typeLabel": "авария",
+          "typeDescription": "Аварийно-восстановительные работы",
+          "dateInterval": "с 6 декабря, 10:10 по 6 декабря, 23:55",
+          "startTs": 1796541000,
+          "endTs": 1796590500,
+          "contacts": "АО «Ярославльводоканал»: +7 (4852) 734-477, +7 (4852) 736-631",
+          "phones": [
+            "+7 (4852) 734-477",
+            "+7 (4852) 736-631"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-20786"
+        },
+        {
           "id": 20742,
           "address": "ул. Строителей: д. 1, к. 3",
           "typeLabel": "авария",
@@ -204,6 +233,20 @@
             "+7 (4852) 253-895"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/planovoe-otklyuchenie-otopleniya-20762"
+        },
+        {
+          "id": 20784,
+          "address": "ул. 1-я Кольцова: д. 40",
+          "typeLabel": "план",
+          "typeDescription": "Ремонт стояков",
+          "dateInterval": "с 6 декабря, 23:32 по 7 декабря, 23:55",
+          "startTs": 1796589120,
+          "endTs": 1796676900,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remont-stoyakov-20784"
         },
         {
           "id": 20783,
