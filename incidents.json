@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-12T15:14:58.710Z",
+  "fetchedAt": "2026-12-13T14:01:42.896Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 47,
-  "total": 47,
-  "emergency": 17,
-  "planned": 30,
+  "apiTotal": 58,
+  "total": 58,
+  "emergency": 19,
+  "planned": 39,
   "groups": [
     {
       "name": "Горячее водоснабжение",
@@ -26,6 +26,20 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-20915"
+        },
+        {
+          "id": 20949,
+          "address": "пр-кт Дзержинского: д. 67",
+          "typeLabel": "план",
+          "typeDescription": "Течь стояка (ГВС)",
+          "dateInterval": "с 13 декабря, 00:00 по 14 декабря, 23:55",
+          "startTs": 1797109200,
+          "endTs": 1797281700,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/tech-stoyaka-20949"
         },
         {
           "id": 20924,
@@ -73,6 +87,34 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avar-vosst-raboti-na-linii-20749"
+        },
+        {
+          "id": 20950,
+          "address": "ул. Городской вал: д. 15 к2",
+          "typeLabel": "план",
+          "typeDescription": "Устранение утечки на водопроводной сети",
+          "dateInterval": "с 13 декабря, 15:33 по 14 декабря, 23:35",
+          "startTs": 1797165180,
+          "endTs": 1797280500,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/ustranenie-utechki-na-vodoprovodnoj-seti-20950"
+        },
+        {
+          "id": 20947,
+          "address": "ул. Бабича: д. 7",
+          "typeLabel": "план",
+          "typeDescription": "Замена стояков",
+          "dateInterval": "с 12 декабря, 15:08 по 14 декабря, 23:55",
+          "startTs": 1797077280,
+          "endTs": 1797281700,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/zamena-stoyakov-20947"
         },
         {
           "id": 20925,
@@ -149,6 +191,20 @@
     {
       "name": "Отопление и горячее водоснабжение",
       "items": [
+        {
+          "id": 20954,
+          "address": "ул. Большая Октябрьская: д. 30а; ул. Комсомольская: д. 12б, д. 12, д. 14, д. 12а",
+          "typeLabel": "авария",
+          "typeDescription": "Аварийно-восстановительные работы на тепловой сети",
+          "dateInterval": "с 14 декабря, 09:00 по 14 декабря, 16:00",
+          "startTs": 1797228000,
+          "endTs": 1797253200,
+          "contacts": "ОА «Яргортеплоэнерго»: +7 (4852) 739-903",
+          "phones": [
+            "+7 (4852) 739-903"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/teplo-set-20954"
+        },
         {
           "id": 20937,
           "address": "ул. Громова: д. 56, к. 2, д. 56, к. 3",
@@ -372,6 +428,20 @@
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-20838"
         },
         {
+          "id": 20944,
+          "address": "ул. Пирогова: д. 49а",
+          "typeLabel": "план",
+          "typeDescription": "Ремонтные работы на внутренних коммуникациях (ХВС)",
+          "dateInterval": "с 12 декабря, 22:00 по 13 декабря, 22:00",
+          "startTs": 1797102000,
+          "endTs": 1797188400,
+          "contacts": "ЕДС ЖКХ: +7 (4852) 404-040",
+          "phones": [
+            "+7 (4852) 404-040"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remontnye-raboty-na-vnutrennih-kommunikaciyah-hvs-20944"
+        },
+        {
           "id": 20836,
           "address": "ул. Елены Колесовой: д. 54",
           "typeLabel": "план",
@@ -418,6 +488,20 @@
     {
       "name": "Отопление",
       "items": [
+        {
+          "id": 20955,
+          "address": "наб. Которосльная: д. 30; пер. Мукомольный: д. 1, д. 4а, д. 4; пер. Октябрьский: д. 3, д. 7, д. 9, д. 5; пер. Южный: д. 4; пл. Богоявленская: д. 4, д. 8; ул. Большая Октябрьская: д. 33а, д. 36, д. 28, д. 33, д. 30а, д. 48а, д. 31, д. 34, д. 46, д. 30, д. 29, д. 41, д. 37/1, д. 48; ул. Комсомольская: д. 20, д. 22, д. 16, д. 10а, д. 14б, д. 18, д. 7, д. 16а, д. 20а; ул. Собинова: д. 48, д. 50б, д. 47а, д. 49, д. 43, д. 41б, д. 43а, д. 51, д. 47, д. 58, д. 53/42, д. 41",
+          "typeLabel": "авария",
+          "typeDescription": "Аварийно-восстановительные работы на теплосети",
+          "dateInterval": "с 14 декабря, 09:00 по 14 декабря, 16:00",
+          "startTs": 1797228000,
+          "endTs": 1797253200,
+          "contacts": "ОА «Яргортеплоэнерго»: +7 (4852) 739-903",
+          "phones": [
+            "+7 (4852) 739-903"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-teploseti-20955"
+        },
         {
           "id": 20916,
           "address": "пр-кт Ленинградский: д. 83",
@@ -474,6 +558,34 @@
             "+7 (4852) 797-086"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/planovoe-otklyuchenie-otopleniya-20941"
+        },
+        {
+          "id": 20945,
+          "address": "ул. Батова: д. 5",
+          "typeLabel": "план",
+          "typeDescription": "Ремонт стояков",
+          "dateInterval": "с 12 декабря, 15:50 по 14 декабря, 23:55",
+          "startTs": 1797079800,
+          "endTs": 1797281700,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remont-stoyakov-20945"
+        },
+        {
+          "id": 20946,
+          "address": "проезд Моторостроителей: д. 8",
+          "typeLabel": "план",
+          "typeDescription": "Ремонт стояков",
+          "dateInterval": "с 12 декабря, 12:36 по 14 декабря, 23:55",
+          "startTs": 1797068160,
+          "endTs": 1797281700,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remont-stoyakov-20946"
         },
         {
           "id": 20942,
@@ -643,6 +755,59 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remont-stoyakov-20119"
+        }
+      ]
+    },
+    {
+      "name": "Электроснабжение",
+      "items": [
+        {
+          "id": 20951,
+          "address": "пер. 2-й Суворовский: д. 9, д. 4, д. 10, д. 13; ул. 2-я Суворовская: д. 5, д. 7; ул. Летная: д. 31, д. 29, д. 39, д. 27, д. 35; ул. Суворовская: д. 20, стр. 2, д. 24, д. 16б, д. 16а, д. 22, д. 20, д. 16, д. 18, д. 32; ул. Шпальная: д. 29, д. 20, д. 30, д. 38б, д. 25/6, д. 19, д. 31, д. 24, д. 26, д. 19, стр. 2, д. 33, д. 22, д. 31а; ш. Тормозное: д. 24, д. 50, д. 44, д. 48, д. 34",
+          "typeLabel": "план",
+          "typeDescription": "Плановое отключение электроэнергии",
+          "dateInterval": "с 14 декабря, 10:00 по 14 декабря, 15:00",
+          "startTs": 1797231600,
+          "endTs": 1797249600,
+          "contacts": "Филиал ПАО «Россети Центр Ярэнерго»: +7 (4852) 744-008, +7 (4852) 301-947, +7 (4852) 307-525 (Диспетчерская)",
+          "phones": [
+            "+7 (4852) 744-008",
+            "+7 (4852) 301-947",
+            "+7 (4852) 307-525"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/Planovoe-otklyuchenie-elektroenergii-20951"
+        },
+        {
+          "id": 20952,
+          "address": "ул. Зеленая: д. 5, д. 19, д. 2, д. 25, д. 27/19, д. 11, д. 26а, д. 6, д. 4, д. 21, д. 12, д. 16, д. 18, д. 24а, д. 15, д. 7, д. 8, д. 10, д. 3, д. 24, д. 17, д. 23, д. 9",
+          "typeLabel": "план",
+          "typeDescription": "Плановое отключение электроэнергии",
+          "dateInterval": "с 14 декабря, 09:00 по 14 декабря, 16:00",
+          "startTs": 1797228000,
+          "endTs": 1797253200,
+          "contacts": "Филиал ПАО «Россети Центр Ярэнерго»: +7 (4852) 744-008, +7 (4852) 301-947, +7 (4852) 307-525 (Диспетчерская)",
+          "phones": [
+            "+7 (4852) 744-008",
+            "+7 (4852) 301-947",
+            "+7 (4852) 307-525"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/Planovoe-otklyuchenie-elektroenergii-20952"
+        },
+        {
+          "id": 20953,
+          "address": "ул. Ильинская: д. 12, д. 15, д. 17, д. 10, д. 9, д. 4, д. 7, д. 6, д. 8, д. 5, д. 13, д. 4а, д. 14, д. 11, д. 19",
+          "typeLabel": "план",
+          "typeDescription": "Плановое отключение электроэнергии",
+          "dateInterval": "с 14 декабря, 09:00 по 14 декабря, 16:00",
+          "startTs": 1797228000,
+          "endTs": 1797253200,
+          "contacts": "Филиал ПАО «Россети Центр Ярэнерго»: +7 (4852) 744-008, +7 (4852) 301-947, +7 (4852) 307-525 (Диспетчерская)",
+          "phones": [
+            "+7 (4852) 744-008",
+            "+7 (4852) 301-947",
+            "+7 (4852) 307-525"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/Planovoe-otklyuchenie-elektroenergii-20953"
         }
       ]
     },
