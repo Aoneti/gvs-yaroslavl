@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T14:01:42.896Z",
+  "fetchedAt": "2026-12-14T05:24:28.113Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 58,
-  "total": 58,
-  "emergency": 19,
-  "planned": 39,
+  "apiTotal": 62,
+  "total": 62,
+  "emergency": 21,
+  "planned": 41,
   "groups": [
     {
       "name": "Горячее водоснабжение",
@@ -26,6 +26,34 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-20915"
+        },
+        {
+          "id": 20960,
+          "address": "проезд Моторостроителей: д. 9, к. 2",
+          "typeLabel": "план",
+          "typeDescription": "Течь стояка (ГВС)",
+          "dateInterval": "с 13 декабря, 20:37 по 14 декабря, 23:55",
+          "startTs": 1797183420,
+          "endTs": 1797281700,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/tech-stoyaka-20960"
+        },
+        {
+          "id": 20961,
+          "address": "ул. Городской вал: д. 15 к2",
+          "typeLabel": "план",
+          "typeDescription": "Течь стояка (ГВС)",
+          "dateInterval": "с 13 декабря, 15:33 по 14 декабря, 23:55",
+          "startTs": 1797165180,
+          "endTs": 1797281700,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/tech-stoyaka-20961"
         },
         {
           "id": 20949,
@@ -87,20 +115,6 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avar-vosst-raboti-na-linii-20749"
-        },
-        {
-          "id": 20950,
-          "address": "ул. Городской вал: д. 15 к2",
-          "typeLabel": "план",
-          "typeDescription": "Устранение утечки на водопроводной сети",
-          "dateInterval": "с 13 декабря, 15:33 по 14 декабря, 23:35",
-          "startTs": 1797165180,
-          "endTs": 1797280500,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/ustranenie-utechki-na-vodoprovodnoj-seti-20950"
         },
         {
           "id": 20947,
@@ -503,6 +517,20 @@
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-teploseti-20955"
         },
         {
+          "id": 20957,
+          "address": "ул. Труфанова: д. 21, к. 2",
+          "typeLabel": "авария",
+          "typeDescription": "Аварийно-восстановительные работы на теплосети",
+          "dateInterval": "с 13 декабря, 16:50 по 14 декабря, 17:00",
+          "startTs": 1797169800,
+          "endTs": 1797256800,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-teploseti-20957"
+        },
+        {
           "id": 20916,
           "address": "пр-кт Ленинградский: д. 83",
           "typeLabel": "авария",
@@ -558,6 +586,20 @@
             "+7 (4852) 797-086"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/planovoe-otklyuchenie-otopleniya-20941"
+        },
+        {
+          "id": 20962,
+          "address": "пр-кт Ленинградский: д. 115",
+          "typeLabel": "план",
+          "typeDescription": "Устранение утечки на тепловой сети",
+          "dateInterval": "с 14.12.2026 01:12 до устранения",
+          "startTs": 1797199920,
+          "endTs": null,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/ustranenie-utechki-na-teplovoj-seti-20962"
         },
         {
           "id": 20945,
@@ -814,6 +856,21 @@
     {
       "name": "Газоснабжение",
       "items": [
+        {
+          "id": 20958,
+          "address": "пер. Индустриальный: д. 1/25, д. 3",
+          "typeLabel": "авария",
+          "typeDescription": "Аварийное отключение",
+          "dateInterval": "с 13.12.2026 17:40 до устранения",
+          "startTs": 1797172800,
+          "endTs": null,
+          "contacts": "АО «Яргазсервис»: +7 (4852) 494-539, +7 (4852) 494-532",
+          "phones": [
+            "+7 (4852) 494-539",
+            "+7 (4852) 494-532"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijnoe-otkluchenie-20958"
+        },
         {
           "id": 20943,
           "address": "ул. Лисицына: д. 30",
