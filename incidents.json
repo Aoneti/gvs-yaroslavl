@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-19T13:45:05.111Z",
+  "fetchedAt": "2026-12-19T18:58:31.389Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 28,
-  "total": 28,
-  "emergency": 15,
-  "planned": 13,
+  "apiTotal": 27,
+  "total": 27,
+  "emergency": 13,
+  "planned": 14,
   "groups": [
     {
       "name": "Горячее водоснабжение",
@@ -93,6 +93,20 @@
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/teplo-set-20905"
         },
         {
+          "id": 21082,
+          "address": "ул. Чкалова: д. 49",
+          "typeLabel": "план",
+          "typeDescription": "Плановое отключение отопления и горячего водоснабжения",
+          "dateInterval": "с 20 декабря, 09:30 по 20 декабря, 15:30",
+          "startTs": 1797748200,
+          "endTs": 1797769800,
+          "contacts": "АО «Ярославские энергосистемы»: +7 (4852) 593-519",
+          "phones": [
+            "+7 (4852) 593-519"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/planovoe-otklyuchenie-otopleniya-i-goryachego-vodosnabzheniya-21082"
+        },
+        {
           "id": 21026,
           "address": "ул. Победы: д. 6",
           "typeLabel": "план",
@@ -168,34 +182,6 @@
     {
       "name": "Отопление",
       "items": [
-        {
-          "id": 21080,
-          "address": "ул. Чкалова: д. 61",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы на теплосети",
-          "dateInterval": "с 19 декабря, 13:00 по 19 декабря, 17:00",
-          "startTs": 1797674400,
-          "endTs": 1797688800,
-          "contacts": "ОА «Яргортеплоэнерго»: +7 (4852) 739-903",
-          "phones": [
-            "+7 (4852) 739-903"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-teploseti-21080"
-        },
-        {
-          "id": 21079,
-          "address": "пр-кт Ленинградский: д. 59",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы в тепловой камере",
-          "dateInterval": "с 19 декабря, 09:20 по 19 декабря, 18:00",
-          "startTs": 1797661200,
-          "endTs": 1797692400,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-v-teplovoj-kamere-21079"
-        },
         {
           "id": 21068,
           "address": "пр-кт Ленинградский: д. 83",
