@@ -1,46 +1,18 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-18T19:24:00.410Z",
+  "fetchedAt": "2026-12-19T05:52:06.966Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 38,
-  "total": 38,
-  "emergency": 18,
-  "planned": 20,
+  "apiTotal": 26,
+  "total": 26,
+  "emergency": 13,
+  "planned": 13,
   "groups": [
     {
       "name": "Горячее водоснабжение",
       "items": [
-        {
-          "id": 21069,
-          "address": "ул. Александра Невского: д. 5, к. 2",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы на линии",
-          "dateInterval": "с 18 декабря, 09:00 по 18 декабря, 23:55",
-          "startTs": 1797573600,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-21069"
-        },
-        {
-          "id": 21075,
-          "address": "ул. Строителей: д. 1, к. 3",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы на линии",
-          "dateInterval": "с 18 декабря, 09:00 по 18 декабря, 23:55",
-          "startTs": 1797573600,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-21075"
-        },
         {
           "id": 21041,
           "address": "ул. Урицкого: д. 67",
@@ -54,95 +26,6 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijnaya-podpitka-21041"
-        },
-        {
-          "id": 21066,
-          "address": "пр-кт Ленинградский: д. 55",
-          "typeLabel": "план",
-          "typeDescription": "Течь стояка (ГВС)",
-          "dateInterval": "с 18 декабря, 00:00 по 18 декабря, 23:55",
-          "startTs": 1797541200,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/tech-stoyaka-21066"
-        },
-        {
-          "id": 21067,
-          "address": "проезд Моторостроителей: д. 8",
-          "typeLabel": "план",
-          "typeDescription": "Течь стояка (ГВС)",
-          "dateInterval": "с 17 декабря, 18:36 по 18 декабря, 23:55",
-          "startTs": 1797521760,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/tech-stoyaka-21067"
-        },
-        {
-          "id": 21059,
-          "address": "проезд Архангельский: д. 1",
-          "typeLabel": "план",
-          "typeDescription": "Течь стояка (ГВС)",
-          "dateInterval": "с 17 декабря, 00:00 по 18 декабря, 23:58",
-          "startTs": 1797454800,
-          "endTs": 1797627480,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/tech-stoyaka-21059"
-        },
-        {
-          "id": 21058,
-          "address": "ул. Панина: д. 37",
-          "typeLabel": "план",
-          "typeDescription": "Течь стояка (ГВС)",
-          "dateInterval": "с 17 декабря, 00:00 по 18 декабря, 23:55",
-          "startTs": 1797454800,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/tech-stoyaka-21058"
-        }
-      ]
-    },
-    {
-      "name": "Холодное и горячее водоснабжение",
-      "items": [
-        {
-          "id": 21074,
-          "address": "ул. Панина: д. 14",
-          "typeLabel": "план",
-          "typeDescription": "Замена участка сети в подвале ж/дома",
-          "dateInterval": "с 18 декабря, 09:00 по 18 декабря, 23:55",
-          "startTs": 1797573600,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/zamena-uchastka-seti-v-podvale-zh/doma-21074"
-        },
-        {
-          "id": 21070,
-          "address": "ш. Тутаевское: д. 87, к. 2",
-          "typeLabel": "план",
-          "typeDescription": "Ремонтные работы на водомерном узле",
-          "dateInterval": "с 18 декабря, 09:00 по 18 декабря, 23:55",
-          "startTs": 1797573600,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remontnye-raboty-na-vodomernom-uzle-21070"
         }
       ]
     },
@@ -283,40 +166,6 @@
       ]
     },
     {
-      "name": "Холодное водоснабжение",
-      "items": [
-        {
-          "id": 21076,
-          "address": "проезд Архангельский: д. 10",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы",
-          "dateInterval": "с 18 декабря, 09:00 по 18 декабря, 23:55",
-          "startTs": 1797573600,
-          "endTs": 1797627300,
-          "contacts": "АО «Ярославльводоканал»: +7 (4852) 734-477, +7 (4852) 736-631",
-          "phones": [
-            "+7 (4852) 734-477",
-            "+7 (4852) 736-631"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-21076"
-        },
-        {
-          "id": 21071,
-          "address": "пр-кт Ленинградский: д. 38",
-          "typeLabel": "план",
-          "typeDescription": "Ремонт общедомовой системы холодного водоснабжения",
-          "dateInterval": "с 18 декабря, 09:00 по 18 декабря, 23:55",
-          "startTs": 1797573600,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remont-obshchedomovoj-sistemi-holodnogo-vodosnabzheniya-21071"
-        }
-      ]
-    },
-    {
       "name": "Отопление",
       "items": [
         {
@@ -332,34 +181,6 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-21068"
-        },
-        {
-          "id": 21073,
-          "address": "ул. Строителей: д. 19",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы на линии",
-          "dateInterval": "с 18 декабря, 09:00 по 18 декабря, 23:55",
-          "startTs": 1797573600,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-21073"
-        },
-        {
-          "id": 21072,
-          "address": "ул. Урицкого: д. 24",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы на линии",
-          "dateInterval": "с 18 декабря, 09:00 по 18 декабря, 23:55",
-          "startTs": 1797573600,
-          "endTs": 1797627300,
-          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
-          "phones": [
-            "+7 (485) 259-42-06"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-21072"
         },
         {
           "id": 20907,
