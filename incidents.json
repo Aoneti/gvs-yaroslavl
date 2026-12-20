@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-20T05:48:47.499Z",
+  "fetchedAt": "2026-12-20T13:58:13.983Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 27,
-  "total": 27,
+  "apiTotal": 26,
+  "total": 26,
   "emergency": 14,
-  "planned": 13,
+  "planned": 12,
   "groups": [
     {
       "name": "Горячее водоснабжение",
@@ -93,20 +93,6 @@
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/teplo-set-20905"
         },
         {
-          "id": 21082,
-          "address": "ул. Чкалова: д. 49",
-          "typeLabel": "план",
-          "typeDescription": "Плановое отключение отопления и горячего водоснабжения",
-          "dateInterval": "с 20 декабря, 09:30 по 20 декабря, 15:30",
-          "startTs": 1797748200,
-          "endTs": 1797769800,
-          "contacts": "АО «Ярославские энергосистемы»: +7 (4852) 593-519",
-          "phones": [
-            "+7 (4852) 593-519"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/planovoe-otklyuchenie-otopleniya-i-goryachego-vodosnabzheniya-21082"
-        },
-        {
           "id": 21026,
           "address": "ул. Победы: д. 6",
           "typeLabel": "план",
@@ -183,19 +169,18 @@
       "name": "Холодное водоснабжение",
       "items": [
         {
-          "id": 21083,
-          "address": "проезд 3-й Ямской: д. 7, д. 9, д. 5; проезд 4-й Ямской: д. 7, д. 8, д. 6а, д. 5; ул. Гужевая: д. 15, д. 9/8, д. 3, д. 1/6, д. 6, д. 10/6, д. 4, д. 14, д. 18, д. 16, д. 23, д. 5, д. 12, д. 5а, д. 25/3, д. 19, д. 21, д. 17, д. 11; ул. Запрудная: д. 16, д. 9/7, д. 10а, д. 18, д. 2, д. 12, д. 4а, д. 2а, д. 20, д. 7/8, д. 15, д. 10, д. 11, д. 4, д. 3; ул. Малая Московская: д. 21, д. 20, д. 15, д. 2, д. 8, д. 13/43, д. 15а, д. 9/25, д. 4, д. 17/28, д. 1, д. 5а, д. 1а, д. 27, д. 7/16, д. 5, д. 3; ул. Ямская: д. 63",
+          "id": 21085,
+          "address": "ул. Журавлева: д. 10",
           "typeLabel": "авария",
           "typeDescription": "Аварийно-восстановительные работы",
-          "dateInterval": "с 20.12.2026 07:00 до устранения",
-          "startTs": 1797739200,
-          "endTs": null,
-          "contacts": "АО «Ярославльводоканал»: +7 (4852) 734-477, +7 (4852) 736-631",
+          "dateInterval": "с 19 декабря, 22:00 по 21 декабря, 23:00",
+          "startTs": 1797706800,
+          "endTs": 1797883200,
+          "contacts": "ЕДС ЖКХ: +7 (4852) 404-040",
           "phones": [
-            "+7 (4852) 734-477",
-            "+7 (4852) 736-631"
+            "+7 (4852) 404-040"
           ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-21083"
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-21085"
         }
       ]
     },
