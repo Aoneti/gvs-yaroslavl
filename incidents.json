@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-26T14:35:54.714Z",
+  "fetchedAt": "2026-12-26T19:14:24.853Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 31,
-  "total": 31,
+  "apiTotal": 32,
+  "total": 32,
   "emergency": 17,
-  "planned": 14,
+  "planned": 15,
   "groups": [
     {
       "name": "Горячее водоснабжение",
@@ -87,6 +87,20 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avar-vosst-raboti-na-linii-21126"
+        },
+        {
+          "id": 21242,
+          "address": "проезд Моторостроителей: д. 9",
+          "typeLabel": "план",
+          "typeDescription": "Засор стояка канализации",
+          "dateInterval": "с 26 декабря, 15:00 по 28 декабря, 23:55",
+          "startTs": 1798286400,
+          "endTs": 1798491300,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/zasor-stoyaka-kanal-21242"
         },
         {
           "id": 21241,
