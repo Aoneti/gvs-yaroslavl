@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-26T06:54:15.821Z",
+  "fetchedAt": "2026-12-26T14:35:54.714Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 32,
-  "total": 32,
+  "apiTotal": 31,
+  "total": 31,
   "emergency": 17,
-  "planned": 15,
+  "planned": 14,
   "groups": [
     {
       "name": "Горячее водоснабжение",
@@ -65,9 +65,9 @@
           "address": "проезд Архангельский: д. 3",
           "typeLabel": "авария",
           "typeDescription": "Аварийно-восстановительные работы на линии",
-          "dateInterval": "с 24 декабря, 14:00 по 26 декабря, 23:00",
+          "dateInterval": "с 24 декабря, 14:00 по 28 декабря, 23:00",
           "startTs": 1798110000,
-          "endTs": 1798315200,
+          "endTs": 1798488000,
           "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
           "phones": [
             "+7 (485) 259-42-06"
@@ -87,6 +87,20 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avar-vosst-raboti-na-linii-21126"
+        },
+        {
+          "id": 21241,
+          "address": "ул. Батова: д. 7, к. 2",
+          "typeLabel": "план",
+          "typeDescription": "Ремонтные работы на водопроводе",
+          "dateInterval": "с 26 декабря, 11:00 по 28 декабря, 23:55",
+          "startTs": 1798272000,
+          "endTs": 1798491300,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remontnye-raboty-na-vodoprovode-21241"
         },
         {
           "id": 21175,
@@ -209,36 +223,6 @@
             "+7 (4852) 253-895"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remontnie-raboti-21240"
-        },
-        {
-          "id": 21237,
-          "address": "ул. Первомайская: д. 17/6, д. 17а",
-          "typeLabel": "план",
-          "typeDescription": "Ремонтные работы",
-          "dateInterval": "с 26 декабря, 09:30 по 26 декабря, 15:30",
-          "startTs": 1798266600,
-          "endTs": 1798288200,
-          "contacts": "Ярославские тепловые сети ПАО «ТГК-2»: +7 (4852) 797-321, +7 (4852) 253-895",
-          "phones": [
-            "+7 (4852) 797-321",
-            "+7 (4852) 253-895"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remontnie-raboti-21237"
-        },
-        {
-          "id": 21234,
-          "address": "пр-кт Дзержинского: д. 33а; пр-кт Ленинградский: д. 67, д. 63б, д. 63, д. 65",
-          "typeLabel": "план",
-          "typeDescription": "Ремонтные работы в тепловой камере",
-          "dateInterval": "с 26 декабря, 09:00 по 26 декабря, 15:00",
-          "startTs": 1798264800,
-          "endTs": 1798286400,
-          "contacts": "Ярославские тепловые сети ПАО «ТГК-2»: +7 (4852) 797-321, +7 (4852) 253-895",
-          "phones": [
-            "+7 (4852) 797-321",
-            "+7 (4852) 253-895"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/teplokamera-21234"
         },
         {
           "id": 21100,
