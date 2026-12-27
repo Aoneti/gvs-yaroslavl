@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-26T19:14:24.853Z",
+  "fetchedAt": "2026-12-27T06:46:47.078Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 32,
-  "total": 32,
+  "apiTotal": 34,
+  "total": 34,
   "emergency": 17,
-  "planned": 15,
+  "planned": 17,
   "groups": [
     {
       "name": "Горячее водоснабжение",
@@ -26,6 +26,34 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-21107"
+        },
+        {
+          "id": 21244,
+          "address": "пр-кт Ленинградский: д. 85",
+          "typeLabel": "план",
+          "typeDescription": "Замена стояков",
+          "dateInterval": "с 27 декабря, 07:00 по 27 декабря, 23:00",
+          "startTs": 1798344000,
+          "endTs": 1798401600,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/zamena-stoyakov-21244"
+        },
+        {
+          "id": 21243,
+          "address": "пр-кт Ленинградский: д. 68",
+          "typeLabel": "план",
+          "typeDescription": "Замена стояков",
+          "dateInterval": "с 26 декабря, 23:00 по 28 декабря, 23:00",
+          "startTs": 1798315200,
+          "endTs": 1798488000,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/zamena-stoyakov-21243"
         },
         {
           "id": 21158,
@@ -51,9 +79,9 @@
           "address": "ул. Туманова: д. 4а",
           "typeLabel": "авария",
           "typeDescription": "Аварийно-восстановительные работы на линии",
-          "dateInterval": "с 24 декабря, 22:00 по 26 декабря, 23:00",
+          "dateInterval": "с 24 декабря, 22:00 по 27 декабря, 23:00",
           "startTs": 1798138800,
-          "endTs": 1798315200,
+          "endTs": 1798401600,
           "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
           "phones": [
             "+7 (485) 259-42-06"
@@ -309,9 +337,9 @@
           "address": "ул. Труфанова: д. 34, к. 3",
           "typeLabel": "авария",
           "typeDescription": "Аварийно-восстановительные работы на линии",
-          "dateInterval": "с 25 декабря, 05:20 по 26 декабря, 23:00",
+          "dateInterval": "с 25 декабря, 05:20 по 27 декабря, 23:00",
           "startTs": 1798165200,
-          "endTs": 1798315200,
+          "endTs": 1798401600,
           "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
           "phones": [
             "+7 (485) 259-42-06"
