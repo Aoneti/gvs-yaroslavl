@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T14:58:28.733Z",
+  "fetchedAt": "2026-12-27T19:28:07.960Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
   "apiTotal": 39,
   "total": 39,
-  "emergency": 18,
-  "planned": 21,
+  "emergency": 17,
+  "planned": 22,
   "groups": [
     {
       "name": "Горячее водоснабжение",
@@ -300,21 +300,6 @@
       "name": "Холодное водоснабжение",
       "items": [
         {
-          "id": 21245,
-          "address": "ул. Чкалова: д. 78б, д. 61, д. 80, д. 63, д. 82",
-          "typeLabel": "авария",
-          "typeDescription": "Аварийно-восстановительные работы",
-          "dateInterval": "с 27.12.2026 13:50 до устранения",
-          "startTs": 1798368600,
-          "endTs": null,
-          "contacts": "АО «Ярославльводоканал»: +7 (4852) 734-477, +7 (4852) 736-631",
-          "phones": [
-            "+7 (4852) 734-477",
-            "+7 (4852) 736-631"
-          ],
-          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-21245"
-        },
-        {
           "id": 21207,
           "address": "ул. Туманова: д. 10а",
           "typeLabel": "авария",
@@ -389,6 +374,20 @@
             "+7 (485) 259-42-06"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-na-linii-20384"
+        },
+        {
+          "id": 21250,
+          "address": "пр-кт Ленинградский: д. 48а",
+          "typeLabel": "план",
+          "typeDescription": "Ремонт стояков",
+          "dateInterval": "с 27 декабря, 16:00 по 28 декабря, 23:59",
+          "startTs": 1798376400,
+          "endTs": 1798491540,
+          "contacts": "АО «УПРАВДОМ ДЗЕРЖИНСКОГО РАЙОНА»: +7 (485) 259-42-06",
+          "phones": [
+            "+7 (485) 259-42-06"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/remont-stoyakov-21250"
         },
         {
           "id": 21180,
