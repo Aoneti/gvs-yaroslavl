@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-31T07:35:36.760Z",
+  "fetchedAt": "2026-12-31T15:54:27.460Z",
   "source": {
     "name": "Мой Дом — Ярославль",
     "url": "https://moydom-yaroslavl.ru/incident"
   },
-  "apiTotal": 10,
-  "total": 10,
-  "emergency": 7,
+  "apiTotal": 11,
+  "total": 11,
+  "emergency": 8,
   "planned": 3,
   "groups": [
     {
@@ -26,6 +26,26 @@
             "+7 (4852) 797-086"
           ],
           "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/planovoe-otklyuchenie-otopleniya-i-goryachego-vodosnabzheniya-21335"
+        }
+      ]
+    },
+    {
+      "name": "Холодное водоснабжение",
+      "items": [
+        {
+          "id": 21336,
+          "address": "пр-кт Московский: д. 153; ул. Кривова: д. 49, д. 41, д. 53, д. 55а, д. 42, д. 53, к. 2, д. 36, д. 43, д. 45, д. 55, д. 51, д. 40, д. 45а, д. 42а, д. 57, д. 41а, д. 47, д. 49а; ул. Ньютона: д. 18, к. 2",
+          "typeLabel": "авария",
+          "typeDescription": "Аварийно-восстановительные работы",
+          "dateInterval": "с 31.12.2026 10:00 до устранения",
+          "startTs": 1798700400,
+          "endTs": null,
+          "contacts": "АО «Ярославльводоканал»: +7 (4852) 734-477, +7 (4852) 736-631",
+          "phones": [
+            "+7 (4852) 734-477",
+            "+7 (4852) 736-631"
+          ],
+          "url": "https://moydom-yaroslavl.ru/incident/yaroslavl/avarijno-vosstanovitelnie-raboti-21336"
         }
       ]
     },
